@@ -274,14 +274,14 @@ export default function Works({ innerRef }: { innerRef: Ref<HTMLElement> }) {
   }, [active])
 
   return (
-    <section className="works" lang="en" ref={innerRef}>
+    <section className="works" aria-labelledby="selected-works" ref={innerRef}>
       <div
         className="wk-gallery"
         ref={galleryRef}
         style={{ height: `calc(100vh + ${scrollRange}px)` }}
       >
         <div className="wk-gallery-sticky">
-          <span className="wk-gallery-title">{data.title}</span>
+          <h2 className="wk-gallery-title" id="selected-works">{data.title}</h2>
 
           <motion.div
             className="wk-track"
