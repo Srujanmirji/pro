@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs>
+    <radialGradient id="ai-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e9bb7c" stop-opacity="0.55" />
+      <stop offset="45%" stop-color="#b8d8c4" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#0a1512" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e9bb7c" />
+      <stop offset="100%" stop-color="#b8d8c4" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="#0d1b17" />
+  <g stroke="#f4efe5" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 150H900M0 300H900M0 450H900M225 0V600M450 0V600M675 0V600" />
+  </g>
+  <circle cx="450" cy="300" r="240" fill="url(#ai-glow)" />
+  <ellipse cx="450" cy="300" rx="230" ry="72" transform="rotate(-14 450 300)" stroke="url(#ring)" stroke-width="2" stroke-opacity="0.7" />
+  <ellipse cx="450" cy="300" rx="170" ry="170" stroke="#b8d8c4" stroke-opacity="0.25" stroke-dasharray="6 8" stroke-width="1.5" />
+  <circle cx="450" cy="300" r="64" fill="#08120f" stroke="#e9bb7c" stroke-width="2.2" />
+  <circle cx="450" cy="300" r="46" fill="#0a1512" />
+  <!-- 6 Agent Nodes -->
+  <g fill="#10201c" stroke="#e9bb7c" stroke-width="2">
+    <circle cx="450" cy="130" r="14" />
+    <circle cx="597" cy="215" r="14" />
+    <circle cx="597" cy="385" r="14" />
+    <circle cx="450" cy="470" r="14" />
+    <circle cx="303" cy="385" r="14" />
+    <circle cx="303" cy="215" r="14" />
+  </g>
+  <g fill="#b8d8c4">
+    <circle cx="450" cy="130" r="4" />
+    <circle cx="597" cy="215" r="4" />
+    <circle cx="597" cy="385" r="4" />
+    <circle cx="450" cy="470" r="4" />
+    <circle cx="303" cy="385" r="4" />
+    <circle cx="303" cy="215" r="4" />
+  </g>
+  <text x="48" y="546" fill="#f4efe5" fill-opacity="0.48" font-family="monospace" font-size="18" letter-spacing="4">01 // AGENTIC ORCHESTRATION</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs>
+    <radialGradient id="plat-glow" cx="65%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#b8d8c4" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#0a1512" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="900" height="600" fill="#0d1b17" />
+  <rect width="900" height="600" fill="url(#plat-glow)" />
+  <g stroke="#f4efe5" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 120H900M0 240H900M0 360H900M0 480H900M180 0V600M360 0V600M540 0V600M720 0V600" />
+  </g>
+  <!-- Two-sided marketplace network + telemetry bar chart -->
+  <g stroke="#b8d8c4" stroke-opacity="0.45" stroke-width="1.8">
+    <path d="M220 210 L450 280 L680 190" />
+    <path d="M220 360 L450 280 L680 370" />
+    <path d="M450 150 L450 410" stroke-dasharray="5 6" />
+  </g>
+  <rect x="374" y="236" width="152" height="88" rx="16" fill="#152821" stroke="#e9bb7c" stroke-width="2" />
+  <rect x="404" y="264" width="92" height="10" rx="5" fill="#e9bb7c" fill-opacity="0.85" />
+  <rect x="420" y="286" width="60" height="8" rx="4" fill="#b8d8c4" fill-opacity="0.7" />
+  <circle cx="220" cy="210" r="24" fill="#152821" stroke="#b8d8c4" stroke-width="2" />
+  <circle cx="220" cy="360" r="24" fill="#152821" stroke="#b8d8c4" stroke-width="2" />
+  <circle cx="680" cy="190" r="24" fill="#152821" stroke="#e9bb7c" stroke-width="2" />
+  <circle cx="680" cy="370" r="24" fill="#152821" stroke="#e9bb7c" stroke-width="2" />
+  <text x="48" y="546" fill="#f4efe5" fill-opacity="0.48" font-family="monospace" font-size="18" letter-spacing="4">02 // PRODUCT PLATFORMS</text>
+</svg>
